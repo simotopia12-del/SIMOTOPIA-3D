@@ -14,3 +14,7 @@ Features
 Platform
 
 Android
+- name: Set up Android SDK
+  uses: android-actions/setup-android@v3
+  with:
+    accept-android-sdk-licenses: true
